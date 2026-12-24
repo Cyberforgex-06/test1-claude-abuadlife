@@ -1,0 +1,29 @@
+{
+  "name": "abuad-life",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ABUAD LIFE \u2013 an independent, fictional campus life simulator by CyberForgeX.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.client.json && tsc -p tsconfig.test.json",
+    "db:sql": "vite-node scripts/print-sql.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@types/node": "22.20.8",
+    "@types/three": "0.188.0",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "vitest": "3.2.7"
+  }
+}
